@@ -101,17 +101,22 @@
     }
   </style>
   <script>
-    // Ruffle runs the existing SWF in modern browsers without an Adobe Flash plug-in.
+
+
     window.RufflePlayer = window.RufflePlayer || {};
-    window.RufflePlayer.config = {
-      autoplay: "auto",
-      unmuteOverlay: "visible",
-      scale: "showAll",
-      quality: "high",
-      warnOnUnsupportedContent: true,
-      allowFullscreen: true,
-      showSwfDownload: false
-    };
+
+window.RufflePlayer.config = {
+    autoplay: "auto",
+    unmuteOverlay: "visible",
+    scale: "exactFit",
+    forceScale: true,
+    letterbox: "off",
+    quality: "high",
+    warnOnUnsupportedContent: true,
+    allowFullscreen: true,
+    showSwfDownload: false
+};
+    
   </script>
   <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
 </head>
